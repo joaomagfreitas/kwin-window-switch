@@ -32,10 +32,10 @@ function selectNextWindow(direction) {
   }
 }
 
-registerShortcut('nextWindow', 'Select next window', 'Meta+I', function() {
+registerShortcut('nextWindow', 'Select next window', 'Meta+K', function() {
   selectNextWindow(1)
 })
 
-registerShortcut('prevWindow', 'Select previous window', 'Meta+H', function() {
+registerShortcut('prevWindow', 'Select previous window', 'Meta+I', function() {
   selectNextWindow(-1)
 })
